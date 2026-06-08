@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Trebuchet MS', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffe4ee,
+        #fff0f5,
+        #ffd6e7
+    );
+}
+
+.container{
+    width:90%;
+    max-width:750px;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 10px 35px rgba(255,105,180,0.25);
+    z-index:10;
+}
+
+h1{
+    color:#ff4f93;
+    margin-bottom:20px;
+    font-size:2.5rem;
+}
+
+.message{
+    font-size:1.2rem;
+    color:#5c3b4a;
+    line-height:1.9;
+    white-space:pre-line;
+}
+
+.btn{
+    margin-top:35px;
+    display:inline-block;
+    text-decoration:none;
+    background:#ff6ba6;
+    color:white;
+    padding:16px 40px;
+    border-radius:50px;
+    font-size:1.1rem;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(255,107,166,0.4);
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+.heart{
+    position:absolute;
+    color:#ff8fb8;
+    font-size:20px;
+    animation:float linear infinite;
+    user-select:none;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>For You, KAVYAA ❤️</h1>
+
+    <div class="message">
+        I know you're upset with me, and honestly, I understand why.
+        I never wanted to hurt you, and I'm truly sorry for whatever I did.
+
+        You mean a lot to me, and I hate knowing that I've made you sad.
+
+        I don't expect everything to be fixed instantly, but I hope you'll
+        give me a chance to make things right.
+
+    I love you so much kavyaa, mwahh
+
+        ❤️
+
+    </div>
+
+    <a class="btn"
+       href="https://youtu.be/_O8fbvFudmA?t=93"
+       target="_blank">
+       One Last Thing 🎵❤️
+    </a>
+</div>
+
+<script>
+for(let i=0;i<60;i++){
+
+    let heart=document.createElement("div");
+    heart.classList.add("heart");
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(15+Math.random()*35)+"px";
+
+    heart.style.animationDuration=
+        (6+Math.random()*10)+"s";
+
+    heart.style.animationDelay=
+        Math.random()*5+"s";
+
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
